@@ -16,18 +16,20 @@ export const PracticeAreasSection: React.FC = () => {
 
         <div className={styles.grid}>
           {PRACTICE_AREAS.map((area) => (
-            <article
+            <div
               key={area.id}
-              className={`reveal ${area.delayClass} ${styles.card}`.trim()}
+              className={`reveal ${area.delayClass} ${styles.cardReveal}`.trim()}
             >
-              <div className={styles.watermark} aria-hidden="true">
-                <MaterialIcon name={area.icon} className={styles.watermarkIcon} />
-              </div>
+              <article className={styles.card}>
+                <div className={styles.watermark} aria-hidden="true">
+                  <MaterialIcon name={area.icon} className={styles.watermarkIcon} />
+                </div>
 
-              <MaterialIcon name={area.icon} className={styles.icon} />
-              <h3 className={styles.cardTitle}>{area.title}</h3>
-              <p className={styles.cardDescription}>{area.description}</p>
-            </article>
+                <MaterialIcon name={area.icon} className={styles.icon} />
+                <h3 className={styles.cardTitle}>{area.title}</h3>
+                <p className={styles.cardDescription}>{area.description}</p>
+              </article>
+            </div>
           ))}
         </div>
       </div>

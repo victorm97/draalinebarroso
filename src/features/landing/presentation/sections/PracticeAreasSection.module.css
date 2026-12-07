@@ -35,15 +35,22 @@
   gap: 1.5rem;
 }
 
+.cardReveal {
+  height: 100%;
+}
+
 .card {
   position: relative;
+  height: 100%;
   padding: 2rem;
   border-radius: 2rem;
   background-color: var(--color-dark-coffee);
   color: var(--color-white);
   border: 1px solid transparent;
   overflow: hidden;
-  transition: all 500ms var(--ease-default);
+  transition: transform 500ms var(--ease-default),
+    box-shadow 500ms var(--ease-default),
+    border-color 500ms var(--ease-default);
 }
 
 .card:hover {

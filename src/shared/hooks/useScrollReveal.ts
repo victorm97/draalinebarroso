@@ -20,8 +20,8 @@ export function useScrollReveal(): void {
       },
       {
         root: null,
-        rootMargin: '0px',
-        threshold: 0.15,
+        rootMargin: '0px 0px -40px 0px',
+        threshold: 0.1,
       },
     );
 

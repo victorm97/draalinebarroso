@@ -107,13 +107,23 @@ a {
 .reveal {
   opacity: 0;
   will-change: opacity, transform;
-  transition: all 0.9s var(--ease-reveal);
+  transition-property: opacity, transform;
+  transition-duration: 0.9s;
+  transition-timing-function: var(--ease-reveal);
   transform: translateY(30px);
 }
 
 .reveal.active {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 .delay-75 {

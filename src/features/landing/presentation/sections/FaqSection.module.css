@@ -42,7 +42,7 @@
   border: 1px solid rgba(var(--color-outline-variant-rgb), 0.2);
   border-radius: 1rem;
   overflow: hidden;
-  transition: all 300ms var(--ease-default);
+  transition: border-color 300ms var(--ease-default);
 }
 
 .item:hover {

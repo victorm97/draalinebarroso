@@ -16,15 +16,17 @@ export const FaqSection: React.FC = () => {
           {FAQ_ITEMS.map((item) => (
             <div
               key={item.id}
-              className={`reveal ${item.delayClass} ${styles.item}`.trim()}
+              className={`reveal ${item.delayClass}`.trim()}
             >
-              <details className={styles.details}>
-                <summary className={styles.summary}>
-                  <h3 className={styles.question}>{item.question}</h3>
-                  <MaterialIcon name="expand_more" className={styles.chevron} />
-                </summary>
-                <div className={styles.answer}>{item.answer}</div>
-              </details>
+              <div className={styles.item}>
+                <details className={styles.details}>
+                  <summary className={styles.summary}>
+                    <h3 className={styles.question}>{item.question}</h3>
+                    <MaterialIcon name="expand_more" className={styles.chevron} />
+                  </summary>
+                  <div className={styles.answer}>{item.answer}</div>
+                </details>
+              </div>
             </div>
           ))}
         </div>
