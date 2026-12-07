@@ -1,0 +1,31 @@
+.button {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 50;
+  background-color: var(--color-whatsapp);
+  color: var(--color-white);
+  padding: 1rem;
+  border-radius: 9999px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  transition: transform 300ms var(--ease-default), box-shadow 300ms var(--ease-default);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}
+
+.button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.active {
+  /* Mantém gancho de estado idêntico ao comportamento do script original */
+  opacity: 1;
+}
+
+.icon {
+  width: 2rem;
+  height: 2rem;
+}

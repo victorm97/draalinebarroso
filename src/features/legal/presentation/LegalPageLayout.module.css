@@ -1,0 +1,118 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
+
+.header {
+  background-color: var(--color-dark-coffee);
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.logo {
+  height: 4rem;
+  width: auto;
+  filter: brightness(0) invert(1);
+}
+
+.backLink {
+  padding: 0.5rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--color-white);
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 300ms var(--ease-default);
+}
+
+.backLink:hover {
+  background-color: var(--color-white);
+  color: var(--color-dark-coffee);
+}
+
+.main {
+  flex: 1;
+  padding-top: 5rem;
+  padding-bottom: 6rem;
+}
+
+.content {
+  max-width: 52rem;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 2.25rem;
+  font-family: var(--font-serif);
+  color: var(--color-dark-coffee);
+  margin-bottom: 2.5rem;
+  line-height: 1.2;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: rgba(var(--color-on-surface-rgb), 0.78);
+  border-left: 1px solid rgba(var(--color-gold-rgb), 0.3);
+  padding-left: 1.75rem;
+}
+
+.body h2 {
+  font-size: 1.375rem;
+  color: var(--color-dark-coffee);
+  margin-top: 0.75rem;
+}
+
+.footer {
+  background-color: var(--color-dark-coffee);
+  color: var(--color-white);
+  padding: 2.5rem 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footerLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footerLink {
+  transition: color 150ms var(--ease-default);
+}
+
+.footerLink:hover {
+  color: var(--color-gold);
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 3rem;
+  }
+}

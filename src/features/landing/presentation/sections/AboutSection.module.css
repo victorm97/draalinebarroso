@@ -1,0 +1,121 @@
+.section {
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+  background-color: var(--color-surface);
+  overflow: hidden;
+  border-top: 1px solid rgba(var(--color-outline-variant-rgb), 0.1);
+  border-bottom: 1px solid rgba(var(--color-outline-variant-rgb), 0.1);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 5rem;
+  align-items: center;
+}
+
+.photoColumn {
+  position: relative;
+}
+
+.decorativeBorder {
+  display: none;
+}
+
+.photoFrame {
+  aspect-ratio: 1 / 1;
+  max-width: 28rem;
+  margin-left: auto;
+  position: relative;
+  z-index: 10;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1500ms var(--ease-default);
+}
+
+.photoColumn:hover .photo {
+  transform: scale(1.1);
+}
+
+.contentColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--color-gold);
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-family: var(--font-serif);
+  color: var(--color-on-surface);
+  line-height: 1.25;
+}
+
+.oab {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-family: var(--font-sans);
+  color: var(--color-gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  font-size: 1.125rem;
+  color: rgba(var(--color-on-surface-rgb), 0.7);
+  line-height: 1.625;
+  border-left: 1px solid rgba(var(--color-gold-rgb), 0.2);
+  padding-left: 2rem;
+}
+
+@media (min-width: 768px) {
+  .decorativeBorder {
+    display: block;
+    position: absolute;
+    left: 2rem;
+    right: 2rem;
+    top: -2rem;
+    bottom: -2rem;
+    border: 1px solid rgba(var(--color-gold-rgb), 0.3);
+    z-index: 0;
+    transition: all 700ms var(--ease-default);
+  }
+
+  .photoColumn:hover .decorativeBorder {
+    left: 3rem;
+    right: 3rem;
+    top: -3rem;
+    bottom: -3rem;
+  }
+
+  .title {
+    font-size: 3rem;
+    line-height: 1.25;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

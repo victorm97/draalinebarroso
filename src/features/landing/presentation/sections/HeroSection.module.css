@@ -1,0 +1,342 @@
+.section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--color-dark-coffee);
+}
+
+/* Fundo Desktop */
+.desktopBg {
+  display: none;
+}
+
+.desktopBgBase {
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-dark-coffee);
+}
+
+.desktopPhotoWrap {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 55%;
+  z-index: 0;
+}
+
+.heroPhoto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.photoGradientRight {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    var(--color-dark-coffee),
+    rgba(var(--color-dark-coffee-rgb), 0.3),
+    transparent
+  );
+}
+
+.photoGradientBottom {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--color-dark-coffee), transparent, transparent);
+  opacity: 0.6;
+}
+
+.desktopOverlayGradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    var(--color-dark-coffee),
+    rgba(var(--color-dark-coffee-rgb), 0.2),
+    transparent
+  );
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Hero Mobile */
+.mobileHero {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--color-dark-coffee);
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 2rem;
+  text-align: center;
+  gap: 3rem;
+}
+
+.mobileLogo {
+  height: 5rem;
+  width: auto;
+  filter: brightness(0) invert(1) drop-shadow(0 25px 25px rgba(0, 0, 0, 0.15));
+}
+
+.mobilePhotoGroup {
+  position: relative;
+}
+
+.mobileFrameOuter {
+  position: absolute;
+  inset: -1rem;
+  border: 1px solid rgba(var(--color-gold-rgb), 0.3);
+  border-radius: 1rem;
+  pointer-events: none;
+  transform: rotate(3deg);
+  transition: transform 700ms var(--ease-default);
+}
+
+.mobileFrameInner {
+  position: absolute;
+  inset: -1rem;
+  border: 1px solid rgba(var(--color-gold-rgb), 0.1);
+  border-radius: 1rem;
+  pointer-events: none;
+  transform: rotate(-2deg);
+  transition: transform 700ms var(--ease-default);
+}
+
+.mobilePhotoGroup:hover .mobileFrameOuter,
+.mobilePhotoGroup:hover .mobileFrameInner {
+  transform: rotate(0deg);
+}
+
+.mobilePhotoBox {
+  width: 16rem;
+  height: 16rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  position: relative;
+  z-index: 10;
+  border: 2px solid rgba(255, 255, 255, 0.05);
+}
+
+.mobileContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.mobileTextGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.mobileTitle {
+  font-size: 1.875rem;
+  font-family: var(--font-serif);
+  color: var(--color-white);
+  line-height: 1.25;
+}
+
+.accentItalic {
+  font-style: italic;
+  color: var(--color-gold);
+}
+
+.mobileSubtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.625;
+  font-weight: 300;
+}
+
+.mobileCtaWrap {
+  padding-top: 0.5rem;
+}
+
+.mobileCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background-color: var(--color-gold);
+  color: var(--color-white);
+  padding: 1rem 2.5rem;
+  border-radius: 9999px;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  transition: all 300ms var(--ease-default);
+}
+
+.mobileCta:hover {
+  opacity: 0.9;
+}
+
+.mobileCta:active {
+  transform: scale(0.95);
+}
+
+.mobileCtaIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.mobileNav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 1.5rem;
+  row-gap: 0.75rem;
+  padding-top: 1rem;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.mobileNavLink {
+  transition: color 150ms var(--ease-default);
+}
+
+.mobileNavLink:hover {
+  color: var(--color-gold);
+}
+
+/* Conteúdo Desktop */
+.desktopContent {
+  display: none;
+}
+
+.desktopStack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 2.5rem;
+  width: 100%;
+  max-width: 48rem;
+}
+
+.desktopNav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.desktopNavPill {
+  padding: 0.5rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--color-white);
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05));
+  transition: all 300ms var(--ease-default);
+}
+
+.desktopNavPill:hover {
+  background-color: var(--color-white);
+  color: var(--color-dark-coffee);
+}
+
+.desktopTitle {
+  font-size: 3rem;
+  font-family: var(--font-serif);
+  color: var(--color-white);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  filter: drop-shadow(0 10px 8px rgba(0, 0, 0, 0.04))
+    drop-shadow(0 4px 3px rgba(0, 0, 0, 0.1));
+}
+
+.desktopSubtitle {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 42rem;
+  line-height: 1.625;
+  font-weight: 300;
+  filter: drop-shadow(0 4px 3px rgba(0, 0, 0, 0.07))
+    drop-shadow(0 2px 2px rgba(0, 0, 0, 0.06));
+}
+
+.desktopCtaWrap {
+  padding-top: 1rem;
+}
+
+.desktopCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background-color: var(--color-gold);
+  color: var(--color-white);
+  padding: 1.25rem 2.5rem;
+  border-radius: 9999px;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  transition: all 300ms var(--ease-default);
+}
+
+.desktopCta:hover {
+  background-color: rgba(var(--color-gold-rgb), 0.9);
+  transform: translateY(-0.25rem);
+}
+
+.desktopCtaIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .section {
+    background-color: var(--color-surface);
+    padding-top: 6rem;
+    padding-bottom: 5rem;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .desktopBg {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-color: var(--color-dark-coffee);
+  }
+
+  .mobileHero {
+    display: none;
+  }
+
+  .desktopContent {
+    display: block;
+    position: relative;
+    z-index: 10;
+  }
+}
+
+@media (min-width: 1024px) {
+  .desktopTitle {
+    font-size: 4.5rem;
+  }
+
+  .desktopSubtitle {
+    font-size: 1.5rem;
+  }
+}
